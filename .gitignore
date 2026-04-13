@@ -1,0 +1,20 @@
+# Python
+backend/venv/
+backend/.env
+backend/uploads/
+backend/vector_store/
+backend/__pycache__/
+*.pyc
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+test_document.txt
+training-chatbot/test_document.txt
